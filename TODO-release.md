@@ -5,7 +5,10 @@ TODO before release
 - Update all unit tests
    - @JsonProperty
    - @AndroidParcelable
-   - ...
+   - @AndroidFragment
+   - @CustomView(Group)
+   - @AndroidAdapter
+   - @EnumProperty
 - Update documentation
 - Discuss @OnCreate vs. method signature matching (lifecycle methods are filtered out)
     (i.e. if method has one parameter, that is a Bundle, then plug into Activity#onCreate or Fragment#onActivityCreated or Fragment#onCreateView, reference @CustomViewGroup)
