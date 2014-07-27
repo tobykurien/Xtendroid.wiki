@@ -10,6 +10,7 @@ TODO before release
    - @AndroidAdapter
    - @EnumProperty
    - @AndroidLoader, BgLoader
+- Create an example app demonstrating all of this stuff, bonus: it talks with a real json back end, so the efficacy of @JsonProperty can be demonstrated.
 - Update documentation
 - Discuss @OnCreate vs. method signature matching (lifecycle methods are filtered out)
     (i.e. if method has one parameter, that is a Bundle, that is not named after a lifecycle  method, then plug into Activity#onCreate or Fragment#onActivityCreated or Fragment#onCreateView, reference @CustomViewGroup)
