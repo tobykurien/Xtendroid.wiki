@@ -1,7 +1,4 @@
 TODO before release
-- Refactor out expression getting methods to AnnotationLayoutUtils(?) from
-    - @Android{Activity, Fragment}
-    - @CustomViewGroup
 - Update all unit tests, documentation
    - @JsonProperty
    - @AndroidParcelable
@@ -16,3 +13,6 @@ TODO before release
     (i.e. if method has one parameter, that is a Bundle, that is not named after a lifecycle  method, then plug into Activity#onCreate or Fragment#onActivityCreated or Fragment#onCreateView, reference: @CustomViewGroup)
 - Discuss @AndroidView (since AnnotationLayoutUtils does everything already, if the layout is declared)
 - Bonus: give point-by-point example why Xtendroid rules and DI frameworks like RoboGuice, Android Annotations, fair less.
+- Refactor out expression getting methods to AnnotationLayoutUtils(?) from
+    - @Android{Activity, Fragment}
+    - @CustomViewGroup
