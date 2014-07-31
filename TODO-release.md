@@ -1,8 +1,8 @@
 TODO before release
 - Deprecate field-level annotations in favour of class-level annotations? They are more powerful and use less code, e.g. @AndroidView replaced by @AndroidActivity, @AndroidFragment
-   - @JsonProperty replaced by @JsonObject?
-   - @BundleProperty replaced by @BundleObject?
-   - @ParcelableProperty replaced by @ParcelableObject?
+   - @JsonProperty replace with @AndroidJson
+   - @BundleProperty replace with @AndroidBundle
+   - @ParcelableProperty replace with @AndroidParcelable
 - Update all unit tests, documentation
    - @JsonProperty
    - @AndroidParcelable
