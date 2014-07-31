@@ -1,9 +1,5 @@
 TODO before release
-- Deprecate field-level annotations in favour of class-level annotations? They are more powerful and use less code, e.g. @AndroidView replaced by @AndroidActivity, @AndroidFragment
-   - @AndroidPreference should be class-level (need to remain backwards compatible though)
-   - @JsonProperty replace with @AndroidJson
-   - @BundleProperty replace with @AndroidBundle
-   - @ParcelableProperty replace with @AndroidParcelable
+- Deprecate field-level annotations in favour of class-level annotations? [Discuss](https://github.com/tobykurien/Xtendroid/issues/34)
 - Update all unit tests, documentation
    - @JsonProperty
    - @AndroidParcelable
@@ -17,8 +13,11 @@ TODO before release
    - It's actually much better to have lots of small samples (like with Android's APIDemos), so that it's easy to see how each feature is used independently, without having to look through the code of an entire app.
 - Discuss @OnCreate vs. method signature matching (lifecycle methods are filtered out)
     (i.e. if method has one parameter, that is a Bundle, that is not named after a lifecycle  method, then plug into Activity#onCreate or Fragment#onActivityCreated or Fragment#onCreateView, reference: @CustomViewGroup)
+  - (Toby) My view is to still use @OnCreate as it leaves us with a choice of adding other lifecycle interceptors in future. It also allows us to use @OnCreate anywhere (even services, etc.) in future without dev having to worry about exact method name.
 - Discuss @AndroidView (since AnnotationLayoutUtils does everything already, if the layout is declared)
+  - (Toby) Happy to deprecate this annotation
 - Bonus: give point-by-point example why Xtendroid rules and DI frameworks like RoboGuice, Android Annotations, fair less.
+  - (Toby) I have a whole section of documentation planned out called "Design patterns" which will include discussion of DI as well as FRP, etc. I'll start the docs (in the dev branch) and you can add to it.
 - Refactor out expression getting methods to AnnotationLayoutUtils(?) from
     - @Android{Activity, Fragment}
     - @CustomViewGroup
