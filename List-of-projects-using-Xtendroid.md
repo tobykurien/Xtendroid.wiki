@@ -1,4 +1,4 @@
 Name | Description
 --- | ---
-[XtendApp](https://github.com/tobykurien/XtendApp) | Your favourite Kitchensink app
+[XtendApp](https://github.com/tobykurien/XtendApp) | Your favourite kitchen sink app
 [xtendroid-nodejs-repl](https://github.com/Buggaboo/xtendroid-nodejs-repl) | Run nodejs / iojs on android
