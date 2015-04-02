@@ -1,4 +1,4 @@
-1. Fire up Android Studio (Intellij)
+1. Fire up [Android Studio (Intellij)](https://developer.android.com/sdk/index.html)
 2. ... Preferences > Plugins > Browse repositories > Manage repositories > + (add repository)
 3. Paste [this url in the repository dialog box](https://hudson.eclipse.org/xtext/job/xtext-intellij/lastSuccessfulBuild/artifact/git-repo/intellij/build/ideaRepository/updatePlugins.xml)
 4. Hit *OK* to add
