@@ -19,7 +19,7 @@ Update 28 oct 2015: The xtend IDEA plugin is starting to resemble something work
 False alarm: I take it back. 
 
   On Android Studio 1.5 preview 2 (canary) and Intellij IDEA 15 CE
-  Multiple exceptions occur in the `xtext IDEA core plugin`:
+  Multiple exceptions occur in the `xtext IDEA core plugin 2.9 beta 3 release` (@svenefftinge has this been solved?):
 
   Caused by: java.lang.ClassCastException: com.intellij.psi.impl.compiled.ClsFieldImpl cannot be cast to java.lang.Integer
 	at org.eclipse.xtext.idea.common.types.PsiBasedTypeFactory.asInteger(PsiBasedTypeFactory.java:868)
