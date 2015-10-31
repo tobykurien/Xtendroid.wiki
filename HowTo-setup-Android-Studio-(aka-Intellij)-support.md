@@ -12,8 +12,7 @@
 12. ????
 13. Profit
 
-##References
-[1][https://hudson.eclipse.org/xtext/job/xtext-intellij/lastSuccessfulBuild/artifact/git-repo/intellij/build/ideaRepository/updatePlugins.xml]
+[1]: https://hudson.eclipse.org/xtext/job/xtext-intellij/lastSuccessfulBuild/artifact/git-repo/intellij/build/ideaRepository/updatePlugins.xml
 
 Update 28 oct 2015: The xtend IDEA plugin is starting to resemble something workable from version Android Studio 1.5 preview 2 (canary)
 False alarm: I take it back. An exception occurs in the `xtext IDEA core plugin`:
