@@ -16,7 +16,7 @@
 [2]: https://hudson.eclipse.org/xtext/view/Xtext-Xtend/job/xtext-intellij/lastSuccessfulBuild/artifact/git-repo/intellij/build/ideaRepository/updatePlugins.xml
 [3]: https://confluence.jetbrains.com/display/IDEADEV/IDEA+15+EAP
 
-_Update 9 nov 2015_:
+*Update 9 nov 2015*:
 The XtendApp is wonky for some reason. Especially annotations and such. Tested under [IDEA intellij 15 CE][3]. Need help! Android Studio 1.5 preview 2 (canary) is known to be behind the officially supported intellij version (i.e. behind [IDEA intellij 15 CE][3]).
 
-_Update 28 oct 2015_: The xtend IDEA plugin is starting to resemble something workable from version Android Studio 1.5 preview 2 (canary)
+*Update 28 oct 2015*: The xtend IDEA plugin is starting to resemble something workable from version Android Studio 1.5 preview 2 (canary)
