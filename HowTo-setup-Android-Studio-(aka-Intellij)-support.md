@@ -15,3 +15,4 @@
 [1]: https://hudson.eclipse.org/xtext/job/xtext-intellij/lastSuccessfulBuild/artifact/git-repo/intellij/build/ideaRepository/updatePlugins.xml
 [2]: https://hudson.eclipse.org/xtext/view/Xtext-Xtend/job/xtext-intellij/lastSuccessfulBuild/artifact/git-repo/intellij/build/ideaRepository/updatePlugins.xml
 [3]: https://confluence.jetbrains.com/display/IDEADEV/IDEA+15+EAP
+
