@@ -1,4 +1,4 @@
-1. Fire up [Android Studio 2](http://tools.android.com/download/studio/canary/latest) (currently in canary channel)
+1. Fire up [Android Studio 2](http://tools.android.com/download/studio/canary/latest) (currently in canary channel) or IDEA intellij >=15
 2. ... Preferences > Plugins > Browse repositories > Manage repositories > + (add repository)
 3. Paste [this url in the repository dialog box][2]
 4. Hit *OK* to add
