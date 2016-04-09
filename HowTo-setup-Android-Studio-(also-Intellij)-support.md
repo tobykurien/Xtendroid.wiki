@@ -1,6 +1,6 @@
 1. Fire up [Android Studio 2+](http://tools.android.com/download/studio/stable) or IDEA intellij >=15
 2. ... Preferences > Plugins > Browse repositories > Manage repositories > + (add repository)
-3. Paste the IntelliJ Releases or Nightly Builds (recommended) URL from the [Xtend download page][2]
+3. Paste the IntelliJ Releases or Nightly Builds URL from the [Xtend download page][2]
 4. Hit *OK* to add
 5. Hit dropdown 'Repository: All', change to 'Repository: https://download.eclipse...Plugins.xml', press the refresh button
 6. Install all the plugins (3 of them)
